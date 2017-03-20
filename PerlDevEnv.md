@@ -2,11 +2,11 @@
 
 ## Getting the right base system
 
-Here at DuckDuckGo, we only work with Linux (mostly Ubuntu and Debian) as base systems for our code, so only Linux-based development will be covered here. We recommend you have Ubuntu or Debian (it should have Perl 5.10 installed, which is on all stable versions of those distributions); if you are not running either of these operating systems, we recommend you install a virtual machine on your system. Easiest to set up is VMware Player which you can get from [here](http://www.vmware.com/products/player/). You can get a Debian image from [here](http://www.thoughtpolice.co.uk/vmware/#debian6.0). We require that you have some basic knowledge of Linux and know how to handle a shell. We can't really give you hints as to how to obtain this knowledge, but if you have questions, you are welcome to visit us on our [Chat](http://webchat.freenode.net/?channels=duckduckgo) and we can talk about it :).
+Here at DuckDuckGo, we only work with Linux (mostly Ubuntu and Debian) as base systems for our code, so only Linux-based development will be covered here. We recommend you have Ubuntu or Debian (it should have Perl 5.10 installed, which is on all stable versions of those distributions); if you are not running either of these operating systems, we recommend you install a virtual machine on your system. Easiest to set up is VMware Player which you can get from [here](http://www.vmware.com/products/player/). You can get a Debian image from [here](http://www.thoughtpolice.co.uk/vmware/#debian6.0). We require that you have some basic knowledge of Linux and know how to handle a shell. We can't really give you hints as to how to obtain this knowledge, but if you have questions, you are welcome to visit us on our [Chat](https://quackslack.herokuapp.com/) and we can talk about it :).
 
 ## In case of trouble...
 
-Please contact us on our chatroom at http://webchat.freenode.net/?channels=duckduckgo if you run into problems with any of the following steps. The community likes to help people who want to contribute and do real work for DuckDuckGo, so don't be shy :). You can also contact us via email at open@duckduckgo.com .
+Please contact us on our Slack Channel at https://quackslack.herokuapp.com/ if you run into problems with any of the following steps. The community likes to help people who want to contribute and do real work for DuckDuckGo, so don't be shy :). You can also contact us via email at open@duckduckgo.com .
 
 ## Installing required distribution packages
 

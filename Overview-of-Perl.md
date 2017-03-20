@@ -1,5 +1,3 @@
-# Overview of Perl
-
 ## What is Perl?
 
 Perl is a general-purpose scripting language, which is often called "the glue of the internet". It is very flexible and powerful, and so it can be easily misused, which leads to a history full of misunderstandings - so please, forget all of the negative things you may have heard regarding Perl and start getting a feeling for the new, modern culture of Perl.

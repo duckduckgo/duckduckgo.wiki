@@ -10,7 +10,7 @@ At DuckDuckGo we try to use the best-fitting solutions for each problem we tackl
 
 The main difference between the two is the usage of the object layer. For the "Modern" method we use [Moose](https://metacpan.org/module/Moose) as the object layer, which also gives us the power of a Meta layer and the option to use many of the brand-new solutions out there, like [Catalyst](http://www.catalystframework.org/). Also, we use [DBIx::Class](http://metacpan.org/module/DBIx::Class) as a layer to abstract the database in an object orientated, Perl-like way.
 
-For the "Fast" method on the core search engine, we use [Moo](https://metacpan.org/Moo) as the object layer, which gives us the core functions of Moose, but is still as fast as not using an object layer. This allows us to program the same way in both methods, with the simple caveat of having to think about the missing functions when using Moo and the "Fast" method. However, most of these missing functions can be compensated for with a bit of extra code.
+For the "Fast" method on the core search engine, we use [Moo](https://metacpan.org/pod/Moo) as the object layer, which gives us the core functions of Moose, but is still as fast as not using an object layer. This allows us to program the same way in both methods, with the simple caveat of having to think about the missing functions when using Moo and the "Fast" method. However, most of these missing functions can be compensated for with a bit of extra code.
 
 For more information about our object layers Moo and Moose, we suggest you visit our wiki page "[Working with Moo(se)](https://github.com/duckduckgo/duckduckgo/wiki/PerlOO)"
 

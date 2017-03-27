@@ -66,7 +66,7 @@ As a Perl developer, you are likely to make significant use of the Perl distribu
 
 When you start a task which requires you to fulfill some specific requirements, you should normally start by doing a quick search on [MetaCPAN](https://metacpan.org/), which is at the moment the "state-of-the art" CPAN search and documentation reading platform. Important here is: don't think like you need to do much. If you for example want to use an API of a specific webservice, and think like "oh it needs a MD5 hash, so I need an MD5 module", better start thinking about "Hey I wanna do something with Flickr, so I need a Flickr module", cause MANY stuff is directly covered up, and there is no need to recode something that is already there. If its not there, as said, make your own one and let others help you extend it, that's the beauty of Open Source :).
 
-We at DuckDuckGo also have our own "CPAN" style server: we call it [DuckPAN](http://duckpan.org). It will be the upload station for your contributions to DuckDuckGo - we have a wiki page about it here: "[What is the DuckPAN?](https://github.com/duckduckgo/duckduckgo/wiki/DuckPAN)".
+We at DuckDuckGo also have our own "CPAN" style server: we call it [DuckPAN](http://duckpan.org). It will be the upload station for your contributions to DuckDuckGo - you can read about it in the [developer documentation](https://docs.duckduckhack.com/resources/duckpan-overview.html)
 
 ## The Community
 

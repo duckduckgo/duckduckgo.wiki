@@ -7,6 +7,6 @@ Help DuckDuckGo become better at searching your favorite topics!
 3. Use the [developer docs](http://docs.duckduckhack.com/) and the [help](http://docs.duckduckhack.com/resources/get-in-touch.html) of community/staff to make a contribution!  
 
 #### Test and review a current IA. 
-1. Visit an Instant Answer's page by finding it [here](https://duck.co/ia) 
+1. Visit an Instant Answer's page by finding it [here](https://duck.co/ia).
 2. Click on the "Example Queries" within the page to see the IA in action.
 3. Create an issue for bugs or suggestions with the "Create Issue" button on the IA page. 
